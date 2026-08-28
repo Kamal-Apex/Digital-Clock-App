@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Degital Clock | CodeNest</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="color.css" />
+</head>
+
+<body>
+
+    <div id="container">
+
+        <div class="side">
+            <div id="clockTab">🕒</div>
+            <div id="stopwatchTab">⏱</div>
+            <div id="timerTab">⏲</div>
+            <div id="pomodoroTab">🍅</div>
+        </div>
+        <div id="main">
+            <div id="clockContent">
+                <div id="days">
+                    <div class="dayItem">SAT</div>
+                    <div class="dayItem">SUN</div>
+                    <div class="dayItem">MON</div>
+                    <div class="dayItem">TUE</div>
+                    <div class="dayItem">WED</div>
+                    <div class="dayItem">THU</div>
+                    <div class="dayItem">FRI</div>
+                </div>
+                <div id="time">
+                    <span id="hour"></span> :
+                    <span id="minute"></span> :
+                    <span id="second" class="blink"></span>
+                </div>
+                <div id="date"></div>
+            </div>
+
+            <div id="stopwatchContent" class="hidden">
+                <h2>کرونومتر</h2>
+                <div id="stopwatchDisplay" style="font-size:3rem;">00:00:00.00</div>
+                <div class="buttons">
+                    <button id="startStopwatch">شروع</button>
+                    <button id="resetStopwatch">ریست</button>
+                </div>
+            </div>
+
+            <div id="timerContent" class="hidden">
+                <h2>تایمر</h2>
+                <div id="timerDisplay" style="font-size:3rem;">00:00:00</div>
+                <div style="margin-top:10px;">
+                    <input type="number" id="timerHour" placeholder="ساعت" min="0" />
+                    <input type="number" id="timerMinute" placeholder="دقیقه" min="0" max="59" />
+                    <input type="number" id="timerSecond" placeholder="ثانیه" min="0" max="59" />
+                </div>
+                <div class="buttons">
+                    <button id="startTimer">شروع</button>
+                    <button id="resetTimer">ریست</button>
+                </div>
+            </div>
+            
+            <div id="pomodoroContent" class="hidden">
+                <h2>پومودورو</h2>
+                <div id="pomodoroDisplay" style="font-size:3rem;">25:00</div>
+                <div class="buttons">
+                    <button id="startPomodoro">شروع</button>
+                    <button id="resetPomodoro">ریست</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
