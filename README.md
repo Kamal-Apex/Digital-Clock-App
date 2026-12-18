@@ -25,7 +25,7 @@ It displays the current time in hours, minutes, and seconds, and updates in real
 
 ## ▶️ How to Run 
    Clone the repository:  
-   git clone https://github.com/KamalApex/DigitalClock.git
+   git clone https://github.com/Kamal Apex/DigitalClock.git
 
 👨‍💻 Developer
 Kamal Apex
