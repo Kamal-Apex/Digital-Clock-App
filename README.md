@@ -23,21 +23,12 @@ It displays the current time in hours, minutes, and seconds, and updates in real
 
 ---
 
-## ▶️ How to Run  
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/Kamal-Apex/DigitalClock.git
-```
-
-2. Open index.html in your browser.
-
----
+## ▶️ How to Run 
+   Clone the repository:  
+   git clone https://github.com/KamalApex/DigitalClock.git
 
 👨‍💻 Developer
-
-Kamal Kamal
-
-· GitHub: Kamal-Apex
-Kamal Kamal
-
-· GitHub: Kamal-Apex
+Kamal Apex
+Frontend Developer | Founder of TEAM APEX
+🔗 GitHub: Kamal-Apex
+🌐 Portfolio: https://kamalapex2024.vercel.app
