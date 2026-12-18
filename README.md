@@ -1,4 +1,4 @@
-# 🕒 Digital Clock
+# 🕒 Digital Clock App
 
 ### A Simple Real-Time Digital Clock
 
